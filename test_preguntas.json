@@ -1,0 +1,79 @@
+{
+  "preguntas": [
+    {
+      "id": 1,
+      "categoria": "horarios_entrega",
+      "pregunta": "Cuales son los horarios de entrega en Lima Metropolitana?"
+    },
+    {
+      "id": 2,
+      "categoria": "horarios_entrega",
+      "pregunta": "Hacen entregas los domingos y feriados?"
+    },
+    {
+      "id": 3,
+      "categoria": "horarios_entrega",
+      "pregunta": "Cuanto demora un envio a provincia y que tipo de envio express tienen disponible?"
+    },
+    {
+      "id": 4,
+      "categoria": "horarios_entrega",
+      "pregunta": "En que zonas de Lima Metropolitana realizan entregas?"
+    },
+    {
+      "id": 5,
+      "categoria": "horarios_entrega",
+      "pregunta": "Que politica tienen si mi envio se retrasa y tarda mas de lo estimado?"
+    },
+    {
+      "id": 6,
+      "categoria": "seguimiento_pedidos",
+      "pregunta": "Como puedo hacer el seguimiento de mi pedido con codigo AND-2026-123456?"
+    },
+    {
+      "id": 7,
+      "categoria": "seguimiento_pedidos",
+      "pregunta": "Mi pedido aparece como En transito desde hace dos dias. Que significa y cuando se actualiza?"
+    },
+    {
+      "id": 8,
+      "categoria": "seguimiento_pedidos",
+      "pregunta": "Tienen aplicacion movil para hacer seguimiento de mis envios?"
+    },
+    {
+      "id": 9,
+      "categoria": "devoluciones",
+      "pregunta": "Quiero devolver un producto que recibi hace 3 dias. Cual es el procedimiento?"
+    },
+    {
+      "id": 10,
+      "categoria": "devoluciones",
+      "pregunta": "Cuanto tiempo demora el reembolso despues de una devolucion aprobada?"
+    },
+    {
+      "id": 11,
+      "categoria": "general",
+      "pregunta": "Cual es el numero de atencion al cliente y el horario para llamar?"
+    },
+    {
+      "id": 12,
+      "categoria": "devoluciones",
+      "pregunta": "Hay algun costo por devolver un producto y que metodos de reembolso ofrecen?"
+    },
+    {
+      "id": 13,
+      "categoria": "devoluciones",
+      "pregunta": "El producto que recibi esta defectuoso y llego roto, que debo hacer?"
+    },
+    {
+      "id": 14,
+      "categoria": "horarios_entrega",
+      "pregunta": "Hacen entregas los sabados en provincia o solo en Lima?"
+    },
+    {
+      "id": 15,
+      "categoria": "seguimiento_pedidos",
+      "pregunta": "Por cuales canales puedo rastrear mi pedido si perdi el numero de tracking?"
+    }
+  ]
+}

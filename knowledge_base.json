@@ -1,0 +1,75 @@
+{
+  "empresa": {
+    "nombre": "Andes Logistics SAC",
+    "rubro": "Logística y envíos a nivel nacional",
+    "cobertura": "Todo el Perú",
+    "lema": "Conectamos los Andes con el Perú"
+  },
+  "horarios_entrega": {
+    "lima_metropolitana": {
+      "dias": "Lunes a Sábado",
+      "horario": "8:00 AM - 8:00 PM",
+      "tiempo_promedio": "24 a 48 horas",
+      "express": "2 a 4 horas (costo adicional del 30%)"
+    },
+    "provincias": {
+      "dias": "Lunes a Viernes",
+      "horario": "9:00 AM - 6:00 PM",
+      "tiempo_promedio": "3 a 7 días hábiles",
+      "zonas_alejadas": "5 a 10 días hábiles"
+    },
+    "dias_no_laborables": ["Domingos", "Feriados nacionales"],
+    "tipos_envio": {
+      "estandar": "Sin costo adicional, tiempo regular según zona",
+      "express": "Costo adicional del 30%, entrega prioritaria",
+      "same_day": "Disponible solo en Lima Metropolitana, pedidos antes de las 12:00 PM"
+    },
+    "politica_retrasos": "Si el pedido no llega en el tiempo estimado, el cliente recibe un 10% de descuento en su próximo envío."
+  },
+  "seguimiento_pedidos": {
+    "formato_tracking": "AND-YYYY-XXXXXX (donde YYYY es el año y XXXXXX es un código numérico único)",
+    "estados": {
+      "registrado": "El pedido ha sido registrado y está pendiente de recolección en el almacén de origen.",
+      "en_transito": "El pedido se encuentra en ruta hacia el destino. Puede estar en un centro de distribución intermedio.",
+      "en_reparto": "El pedido está en la unidad de reparto asignada. Será entregado en el transcurso del día.",
+      "entregado": "El pedido ha sido entregado exitosamente al destinatario.",
+      "cancelado": "El pedido ha sido cancelado por el cliente o por incidencias operativas."
+    },
+    "canales_seguimiento": {
+      "web": "https://www.andeslogistics.pe/seguimiento",
+      "app_movil": "Disponible en Google Play Store y Apple App Store como 'Andes Logistics'",
+      "whatsapp": "+51 987 654 321 (envía tu código de tracking)"
+    },
+    "actualizacion_estado": "El estado del pedido se actualiza cada 4 horas durante el horario laboral."
+  },
+  "devoluciones": {
+    "plazo_solicitud": "7 días hábiles desde la recepción del pedido",
+    "condiciones": [
+      "Producto en empaque original y sin señales de uso",
+      "Incluir todos los accesorios, manuales y etiquetas originales",
+      "Presentar comprobante de compra o número de tracking",
+      "El producto no debe estar en categoría de 'no retornable' (alimentos perecibles, productos personalizados)"
+    ],
+    "proceso": [
+      "1. Ingresar a la web oficial y llenar el formulario de devolución",
+      "2. Recibirás un correo de confirmación con un código de autorización (RMA)",
+      "3. Andes Logistics programará la recolección del producto en tu domicilio (sin costo)",
+      "4. El producto pasará por revisión de calidad (2 a 3 días hábiles)",
+      "5. Una vez aprobada la devolución, se procesará el reembolso"
+    ],
+    "tiempo_reembolso": "15 días hábiles desde la aprobación de la devolución",
+    "metodos_reembolso": ["Transferencia bancaria", "Depósito a cuenta", "Nota de crédito"],
+    "costo_devolucion": "La primera devolución es gratuita. Devoluciones adicionales tienen un costo de S/ 15.00 por recolección."
+  },
+  "contacto": {
+    "telefono_atencion": "+51 (01) 500-1000",
+    "horario_atencion": "Lunes a Viernes: 7:00 AM - 10:00 PM | Sábados: 8:00 AM - 6:00 PM",
+    "email": "atencionalcliente@andeslogistics.pe",
+    "oficina_principal": "Av. Javier Prado Este 4200, Surco, Lima, Perú"
+  },
+  "cobertura_zonas": {
+    "lima": ["Lima Cercado", "Miraflores", "San Isidro", "Surco", "La Molina", "San Borja", "Barranco", "Chorrillos", "San Miguel", "Magdalena", "Pueblo Libre", "Jesús María", "Lince", "San Luis", "Santa Anita", "Ate", "Comas", "Los Olivos", "San Martín de Porres", "Independencia", "Rímac", "Breña", "El Agustino", "Villa María del Triunfo", "Villa El Salvador"],
+    "provincias_principales": ["Arequipa", "Trujillo", "Chiclayo", "Piura", "Cusco", "Huancayo", "Iquitos", "Pucallpa", "Tacna", "Juliaca", "Cajamarca", "Ayacucho", "Puno", "Tarapoto"],
+    "zonas_especiales": "Para envíos a zonas rurales o de difícil acceso, contactar directamente al centro de atención."
+  }
+}
